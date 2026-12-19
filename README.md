@@ -2,6 +2,10 @@
 
 Type Nepali with English letters on Android: `kha` → ख, `namaste` → नमस्ते, `gharma` → घरमा.
 
+## [⬇️ Download APK](https://github.com/neplantqre/kakha-keyboard/releases/latest/download/KaKhaKeyboard.apk)
+
+Tap the link on your Android phone, then open the downloaded file to install it.
+
 ## Features
 
 - **Rough spelling is fine.** `baahaduurr` gives बहादुर. Backspace right after a correction brings back what you typed.
@@ -15,7 +19,7 @@ Type Nepali with English letters on Android: `kha` → ख, `namaste` → नम
 
 Needs Android 7 or newer.
 
-1. Download the APK from **Releases** and open it on your phone.
+1. Tap **Download APK** above and open the file on your phone.
 2. Allow installing from this source if Android asks.
 3. Open **KaKha Keyboard**, tap button 1 to turn it on, then button 2 to select it.
 
